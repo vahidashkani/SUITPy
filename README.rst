@@ -5,31 +5,22 @@ The package provides some basic functionality of the original SUIT toolbox for M
 Currently, only mapping of volume data to the flatmap and display of the flatmap are implemented.
 
 
----
 
 ## Personal Contribution
 
-This repository is a personal fork of **SUITPy**, originally 
-developed by the **Diedrichsen Lab at Western University** 
-and its collaborators.
+This repository is a personal fork of **SUITPy**, originally developed by the **Diedrichsen Lab at Western University** and its collaborators.
 
-I contributed to the development of SUITPy and am a co-author 
-of its 2026 publication in *Imaging Neuroscience*.
+I contributed to the development of SUITPy and am a co-author of its 2026 publication in *Imaging Neuroscience*.
 
-This repository serves as part of my research and software 
-development portfolio.
-
----
+This repository serves as part of my research and software development portfolio.
 
 ## Official Resources
 
-| Resource | Link |
-| :--- | :--- |
-| Source Code | [GitHub Repository](https://github.com/DiedrichsenLab/SUITPy) |
-| Documentation | [Read the Docs](https://suitpy.readthedocs.io/) |
-| Publication | [Imaging Neuroscience](https://doi.org/10.1162/IMAG.a.1323) |
+- **Source code:** [DiedrichsenLab/SUITPy](https://github.com/DiedrichsenLab/SUITPy)
+- **Documentation:** [SUITPy Documentation](https://suitpy.readthedocs.io/)
+- **Publication:** [Imaging Neuroscience (2026)](https://doi.org/10.1162/IMAG.a.1323)
 
----
+
 
 ## License and Attribution
 
