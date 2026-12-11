@@ -4,27 +4,37 @@ SUITPy: Analysis and visualization of cerebellar imaging data.
 The package provides some basic functionality of the original SUIT toolbox for Matlab (https://github.com/jdiedrichsen/suit).
 Currently, only mapping of volume data to the flatmap and display of the flatmap are implemented.
 
-Personal Contribution
-----------------------
 
-This repository is a personal fork of SUITPy, originally developed by the Diedrichsen Lab at Western University and its collaborators.
-I contributed to the development of SUITPy and am a co-author of its 2026 publication in Imaging Neuroscience.
-This repository serves as part of my research and software development portfolio.
+---
 
-Official resources:
-Source code: 
-        
-        https://github.com/DiedrichsenLab/SUITPy
+## Personal Contribution
 
-Documentation: 
-   
-        https://suitpy.readthedocs.io/
+This repository is a personal fork of **SUITPy**, originally 
+developed by the **Diedrichsen Lab at Western University** 
+and its collaborators.
 
-Publication: 
+I contributed to the development of SUITPy and am a co-author 
+of its 2026 publication in *Imaging Neuroscience*.
 
-        https://doi.org/10.1162/IMAG.a.1323
+This repository serves as part of my research and software 
+development portfolio.
+
+---
+
+## Official Resources
+
+| Resource | Link |
+| :--- | :--- |
+| Source Code | [GitHub Repository](https://github.com/DiedrichsenLab/SUITPy) |
+| Documentation | [Read the Docs](https://suitpy.readthedocs.io/) |
+| Publication | [Imaging Neuroscience](https://doi.org/10.1162/IMAG.a.1323) |
+
+---
+
+## License and Attribution
 
 All original copyright notices, acknowledgements, and licensing terms are preserved.
+
 
 
 Important links
