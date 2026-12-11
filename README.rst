@@ -13,14 +13,6 @@ This repository is a personal fork of **SUITPy**, originally developed by the **
 I contributed to the development of SUITPy and am a co-author of its 2026 publication in *Imaging Neuroscience*.
 This repository serves as part of my research and software development portfolio.
 
-#Official Resources
-
-- **Source code:** [DiedrichsenLab/SUITPy](https://github.com/DiedrichsenLab/SUITPy)
-- **Documentation:** [SUITPy Documentation](https://suitpy.readthedocs.io/)
-- **Publication:** [Imaging Neuroscience (2026)](https://doi.org/10.1162/IMAG.a.1323)
-
-
-
 Important links
 ---------------
 
