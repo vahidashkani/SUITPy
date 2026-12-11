@@ -13,7 +13,7 @@ This repository serves as part of my research and software development portfolio
 
 Official resources:
 Source code: 
-    `https://github.com/DiedrichsenLab/SUITPy`
+        https://github.com/DiedrichsenLab/SUITPy
 Documentation: 
     `https://suitpy.readthedocs.io/`
 Publication: 
