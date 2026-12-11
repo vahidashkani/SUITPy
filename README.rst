@@ -8,19 +8,16 @@ Personal Contribution
 ----------------------
 
 This repository is a personal fork of SUITPy, originally developed by the Diedrichsen Lab at Western University and its collaborators.
-
 I contributed to the development of SUITPy and am a co-author of its 2026 publication in Imaging Neuroscience.
-
 This repository serves as part of my research and software development portfolio.
 
 Official resources:
-
-Source code: `https://github.com/DiedrichsenLab/SUITPy`
-
-Documentation: `https://suitpy.readthedocs.io/`
-
-Publication: `https://doi.org/10.1162/IMAG.a.1323`
-
+Source code: 
+    `https://github.com/DiedrichsenLab/SUITPy`
+Documentation: 
+    `https://suitpy.readthedocs.io/`
+Publication: 
+    `https://doi.org/10.1162/IMAG.a.1323`
 All original copyright notices, acknowledgements, and licensing terms are preserved.
 
 
