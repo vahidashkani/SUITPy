@@ -13,11 +13,17 @@ This repository serves as part of my research and software development portfolio
 
 Official resources:
 Source code: 
-        https://github.com/DiedrichsenLab/SUITPy
+        
+`https://github.com/DiedrichsenLab/SUITPy`
+
 Documentation: 
-    `https://suitpy.readthedocs.io/`
+   
+`https://suitpy.readthedocs.io/`
+
 Publication: 
+
     `https://doi.org/10.1162/IMAG.a.1323`
+
 All original copyright notices, acknowledgements, and licensing terms are preserved.
 
 
